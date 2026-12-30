@@ -47,10 +47,7 @@ Também são apresentados projetos e assistentes personalizados com inteligênci
 ```text
 index.html
 assets/
-  css/
-  js/
   img/
-downloads/
 robots.txt
 sitemap.xml
 CNAME
